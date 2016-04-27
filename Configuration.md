@@ -1,0 +1,32 @@
+TallNether will by default ignore any world not specified in the config file. 'enabled' is the only setting required; all other settings have built-in defaults that will be used if you do not put them in the config.
+
+| Setting | Default | Minecraft Default | Effect |
+|---|---|---|---|
+| enabled | false | N/A | Whether or not TallNether is enabled for the world. This setting is required.|
+| farlands | false | false | This will enable the classic Far Lands to generate should you go out that far in the nether. |
+| lava-sea-level | 40 | 32 | Sets what layer of the world the lava seas will be at. |
+| gravel-soulsand-limit | 128 | 64 | This is the maximum height that gravel and soulsand will generate at. |
+| lavafall-attempts | 16 | 8 | How many times to attempt creating a lavafall |
+| lavafall-min-height | 4 | 4 | Minimum height for lavafall generation |
+| lavafall-max-height | 248 | 120 | Maximum height for lavafall generation |
+| fire-attempts | 20 | 10 | How many times to attempt generating fire |
+| fire-min-height | 4 | 4 | Minimum height for fire |
+| fire-max-height | 248 | 120 | Maximum height for fire |
+| glowstone1-attempts | 20 | 10 | How many attempts to generate glowstone on the first round |
+| glowstone1-min-height | 4 | 4 | Minimum height for the first round of glowstone |
+| glowstone1-max-height | 248 | 120 | Maximum height for the first round of glowstone |
+| glowstone2-attempts | 20 | 10 | How many attempts to generate glowstone on the second round. This is handled slightly different from the first round. |
+| glowstone2-min-height | 0 | 0 | Minimum height for the second round of glowstone |
+| glowstone2-max-height | 256 | 128 | Maximum height for the second round of glowstone |
+| brown-shroom-attempts | 4 | 1 | How many attempts to generate brown mushroom patches |
+| brown-shroom-min-height | 0 | 0 | Minimum height for brown mushrooms |
+| brown-shroom-max-height | 256 | 128 | Maximum height for brown mushrooms |
+| red-shroom-attempts | 4 | 1 | How many attempts to generate red mushroom patches |
+| red-shroom-min-height | 0 | 0 | Minimum height for red mushrooms |
+| red-shroom-max-height | 256 | 128 | Maximum height for red mushrooms |
+| quartz-attempts | 32 | 16 | How many attempts to generate nether quartz |
+| quartz-min-height | 10 | 10 | Minimum height for nether quartz |
+| quartz-max-height | 246 | 108 | Maximum height for nether quartz |
+| hidden-lava-attempts | 32 | 16 | How many attempts to generate hidden lava inside netherrack |
+| hidden-lava-min-height | 10 | 10 | Minimum height for hidden lava |
+| hidden-lava-max-height | 246 | 108 | Maximum height for hidden lava |
