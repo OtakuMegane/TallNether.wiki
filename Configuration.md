@@ -27,11 +27,11 @@ TallNether will by default ignore any world not specified in the config file. 'e
 | glowstone2-min-height | 0 | 0 | Minimum height for the second round of glowstone |
 | glowstone2-max-height | 256 | 128 | Maximum height for the second round of glowstone |
 | | | | |
-| brown-shroom-attempts | 4 | 1 | How many attempts to generate brown mushroom patches |
+| brown-shroom-attempts | 3 | 1 | How many attempts to generate brown mushroom patches |
 | brown-shroom-min-height | 0 | 0 | Minimum height for brown mushrooms |
 | brown-shroom-max-height | 256 | 128 | Maximum height for brown mushrooms |
 | | | | |
-| red-shroom-attempts | 4 | 1 | How many attempts to generate red mushroom patches |
+| red-shroom-attempts | 3 | 1 | How many attempts to generate red mushroom patches |
 | red-shroom-min-height | 0 | 0 | Minimum height for red mushrooms |
 | red-shroom-max-height | 256 | 128 | Maximum height for red mushrooms |
 | | | | |
