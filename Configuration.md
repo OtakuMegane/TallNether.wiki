@@ -5,7 +5,8 @@ TallNether will by default ignore any world not specified in the config file. 'e
 | enabled | false | N/A | Whether or not TallNether is enabled for the world. This setting is required.|
 | farlands | false | false | This will enable the classic Far Lands to generate should you go out that far in the nether. |
 | lava-sea-level | 40 | 32 | Sets what layer of the world the lava seas will be at. |
-| gravel-soulsand-limit | 128 | 64 | This is the maximum height that gravel and soulsand will generate at. |
+| gravel-limit | 128 | 64 | This is the maximum height that gravel will generate at. |
+| soulsand-limit | 128 | 64 | This is the maximum height that soulsand will generate at. |
 | lavafall-attempts | 16 | 8 | How many times to attempt creating a lavafall |
 | lavafall-min-height | 4 | 4 | Minimum height for lavafall generation |
 | lavafall-max-height | 248 | 120 | Maximum height for lavafall generation |
