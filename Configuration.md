@@ -1,14 +1,13 @@
 TallNether will by default ignore any world not specified in the config file. 'enabled' is the only setting required; all other settings have built-in defaults that will be used if you do not put them in the config. Setting max-height or attempt values to 0 will disable generation of that item.
 
-Please note that many aspects of Minecraft's world generation are a bit weird, not to mention the obfuscated code. I've spent considerable time experimenting and working out what all these settings really do but sometimes it's not 100% clear how something works or certain settings may cause odd behaviors. If possible it is recommended to experiment with the plugin on a test server or map first.
+Please note that many aspects of Minecraft's world generation are a bit weird, not to mention the obfuscated code. I've spent considerable time experimenting and working out what all these settings really do but sometimes it's not 100% clear how something works or certain settings may cause odd behaviors. If possible it is recommended to experiment with the plugin on a test server or map first to be sure you like the result.
 
 | Setting | Default | Minecraft Default | Effect |
 |---|---|---|---|
 | enabled | false | N/A | Whether or not TallNether is enabled for the world. **This setting is required.**|
 | farlands | false | false | This will enable the classic Far Lands to generate should you go out that far in the nether. |
 | lava-sea-level | 40 | 32 | Sets what layer of the world the lava seas will be at. |
-| gravel-limit | 96 | 64 | This is the maximum height that gravel will generate at. |
-| soulsand-limit | 96 | 64 | This is the maximum height that soulsand will generate at. |
+| gravel-soulsand-limit | 96 | 63 | This is the maximum height that soul sand  and gravel will generate at. |
 | | | | |
 | fortress-min | 64 | 48 | Minimum height for nether fortresses |
 | fortress-max | 90 | 70 | Maximum height for nether fortresses |
