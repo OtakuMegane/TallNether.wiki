@@ -4,6 +4,8 @@ If you need an extra copy of the base config file you can get it here: [config.y
 
 Please note that many aspects of Minecraft's world generation are complex, not to mention the obfuscated code. I've spent considerable time experimenting and working out what all these settings really do but sometimes it's not 100% clear how something works or certain settings may cause odd behaviors. If possible it is recommended to experiment with the plugin on a test server or map first to be sure you like the result.
 
+Increasing the values for things like fire and glowstone significantly will affect the generation load. So don't go too crazy unless you don't mind lag when generating new chunks.
+
 | Setting | TallNether Default | Minecraft Default | Effect |
 |---|---|---|---|
 | enabled | false | N/A | Whether or not TallNether is enabled for the world. **This setting is required.**|
