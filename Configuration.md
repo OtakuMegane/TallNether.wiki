@@ -6,13 +6,13 @@ Please note that many aspects of Minecraft's world generation are a bit weird, n
 |---|---|---|---|
 | enabled | false | N/A | Whether or not TallNether is enabled for the world. **This setting is required.**|
 | farlands | false | false | This will enable the classic Far Lands to generate should you go out that far in the nether. |
-| lava-sea-level | 40 | 32 | Sets what layer of the world the lava seas will be at. |
-| gravel-soulsand-limit | 96 | 64 | This is the maximum height that soul sand  and gravel will generate at. |
+| lava-sea-level | 48 | 32 | Sets what layer of the world the lava seas will be at. |
+| gravel-soulsand-limit | 128 | 64 | This is the maximum height that soul sand  and gravel will generate at. |
 | | | | |
 | fortress-min | 64 | 48 | Minimum height for nether fortresses |
 | fortress-max | 90 | 70 | Maximum height for nether fortresses |
 | | | | |
-| lavafall-attempts | 16 | 8 | How many times to attempt creating a lavafall |
+| lavafall-attempts | 12 | 8 | How many times to attempt creating a lavafall |
 | lavafall-min-height | 4 | 4 | Minimum height for lavafall generation |
 | lavafall-max-height | 248 | 120 | Maximum height for lavafall generation |
 | | | | |
@@ -28,11 +28,11 @@ Please note that many aspects of Minecraft's world generation are a bit weird, n
 | glowstone2-min-height | 0 | 0 | Minimum height for the second round of glowstone |
 | glowstone2-max-height | 256 | 128 | Maximum height for the second round of glowstone |
 | | | | |
-| brown-shroom-attempts | 3 | 1 | How many attempts to generate brown mushroom patches |
+| brown-shroom-attempts | 2 | 1 | How many attempts to generate brown mushroom patches |
 | brown-shroom-min-height | 0 | 0 | Minimum height for brown mushrooms |
 | brown-shroom-max-height | 256 | 128 | Maximum height for brown mushrooms |
 | | | | |
-| red-shroom-attempts | 3 | 1 | How many attempts to generate red mushroom patches |
+| red-shroom-attempts | 2 | 1 | How many attempts to generate red mushroom patches |
 | red-shroom-min-height | 0 | 0 | Minimum height for red mushrooms |
 | red-shroom-max-height | 256 | 128 | Maximum height for red mushrooms |
 | | | | |
