@@ -1,5 +1,5 @@
-Not too difficult to install. However the config file needs to be in place before starting up the server, otherwise you may get some vanilla nether chunks generated.
+Not too difficult to install. However the config file needs to be set up before starting up the server, otherwise you may get some vanilla nether chunks generated.
 
- - Download TallNether pluing to the plugins directory
- - Create a new directory in plugins named TallNether
- - Inside the TallNether directory create a config.yml file and set up your configuration there
+1. Download TallNether .zip and extract the files to the plugins directory.
+1. You should have a TallNether.jar and a directory named TallNether.
+1. Inside the TallNether directory edit the config.yml file to set up your [[configuration]].
