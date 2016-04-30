@@ -7,7 +7,7 @@ Please note that many aspects of Minecraft's world generation are a bit weird, n
 | enabled | false | N/A | Whether or not TallNether is enabled for the world. **This setting is required.**|
 | farlands | false | false | This will enable the classic Far Lands to generate should you go out that far in the nether. |
 | lava-sea-level | 40 | 32 | Sets what layer of the world the lava seas will be at. |
-| gravel-soulsand-limit | 96 | 63 | This is the maximum height that soul sand  and gravel will generate at. |
+| gravel-soulsand-limit | 96 | 64 | This is the maximum height that soul sand  and gravel will generate at. |
 | | | | |
 | fortress-min | 64 | 48 | Minimum height for nether fortresses |
 | fortress-max | 90 | 70 | Maximum height for nether fortresses |
