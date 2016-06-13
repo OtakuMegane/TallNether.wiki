@@ -47,3 +47,7 @@ Increasing the values for things like fire and glowstone significantly will affe
 | hidden-lava-attempts | 32 | 16 | How many attempts to generate hidden lava inside netherrack |
 | hidden-lava-min-height | 10 | 10 | Minimum height for hidden lava |
 | hidden-lava-max-height | 246 | 108 | Maximum height for hidden lava |
+| | | | |
+| magma-block-attempts | 4 | 4 | How many attempts to generate veins of magma block |
+| magma-block-min-height | 43 | 27 | Minimum height for magma blocks |
+| magma-block-max-height | 53 | 37 | Maximum height for magma blocks |
