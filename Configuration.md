@@ -10,6 +10,10 @@ Increasing the values for things like fire and glowstone significantly will affe
 |---|---|---|---|
 | enabled | false | N/A | Whether or not TallNether is enabled for the world. **This setting is required.**|
 | farlands | false | false | This will enable the classic Far Lands to generate should you go out that far in the nether. |
+| lowX | -12550824 | -12550824 | The lowest point along the x-axis before the Far Lands begin. |
+| lowZ | -12550824 | -12550824 | The lowest point along the z-axis before the Far Lands begin. |
+| highX | 12550824 | 12550824 | The highest point along the x-axis before the Far Lands begin. |
+| highZ | 12550824 | 12550824 | The highest point along the z-axis before the Far Lands begin. |
 | lava-sea-level | 48 | 32 | Sets what layer of the world the lava seas will be at. |
 | gravel-soulsand-limit | 128 | 64 | This is the maximum height that soul sand  and gravel will generate at. |
 | | | | |
