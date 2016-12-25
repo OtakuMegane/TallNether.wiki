@@ -6,6 +6,8 @@ Please note that many aspects of Minecraft's world generation are complex, not t
 
 Increasing the values for things like fire and glowstone significantly will affect the generation load. So don't go too crazy unless you don't mind lag when generating new chunks.
 
+When setting custom coordinates for where the Far Lands begin, the exact beginning may be off by several blocks in either direction; this is due to the noise generator working with 4-block intervals.
+
 | Setting | TallNether Default | Minecraft Default | Effect |
 |---|---|---|---|
 | enabled | false | N/A | Whether or not TallNether is enabled for the world. **This setting is required.**|
