@@ -19,7 +19,7 @@ When setting custom coordinates for where the Far Lands begin, the exact beginni
 | lava-sea-level | 48 | 32 | Sets what layer of the world the lava seas will be at. |
 | | | | |
 | generate-gravel | true | true | Whether to generate gravel |
-| generate-soulsand | true | true | Whether to generate soulsand |
+| generate-soulsand | true | true | Whether to generate soulsand. Soulsand and nether wart inside fortresses will still generate even when this is set to false. |
 | gravel-soulsand-limit | 128 | 64 | This is the maximum height that soul sand and gravel will generate at. |
 | | | | |
 | generate-fortress | true | true | Whether to generate nether fortresses or not. This will override both vanilla and PaperSpigot world settings |
