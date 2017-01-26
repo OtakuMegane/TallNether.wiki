@@ -17,8 +17,11 @@ When setting custom coordinates for where the Far Lands begin, the exact beginni
 | highX | 12550824 | 12550824 | The highest coordinate along the x-axis before the Far Lands begin. |
 | highZ | 12550824 | 12550824 | The highest coordinate along the z-axis before the Far Lands begin. |
 | lava-sea-level | 48 | 32 | Sets what layer of the world the lava seas will be at. |
-| gravel-soulsand-limit | 128 | 64 | This is the maximum height that soul sand  and gravel will generate at. |
+| generate-gravel | true | true | Whether to generate gravel |
+| generate-soulsand | true | true | Whether to generate soulsand |
+| gravel-soulsand-limit | 128 | 64 | This is the maximum height that soul sand and gravel will generate at. |
 | | | | |
+| generate-fortress | true | true | Whether to generate nether fortresses or not |
 | fortress-min | 64 | 48 | Minimum height for nether fortresses |
 | fortress-max | 90 | 70 | Maximum height for nether fortresses |
 | | | | |
