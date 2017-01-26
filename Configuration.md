@@ -22,7 +22,7 @@ When setting custom coordinates for where the Far Lands begin, the exact beginni
 | generate-soulsand | true | true | Whether to generate soulsand |
 | gravel-soulsand-limit | 128 | 64 | This is the maximum height that soul sand and gravel will generate at. |
 | | | | |
-| generate-fortress | true | true | Whether to generate nether fortresses or not |
+| generate-fortress | true | true | Whether to generate nether fortresses or not. This will override both vanilla and PaperSpigot world settings |
 | fortress-min | 64 | 48 | Minimum height for nether fortresses |
 | fortress-max | 90 | 70 | Maximum height for nether fortresses |
 | | | | |
