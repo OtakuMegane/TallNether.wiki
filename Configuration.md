@@ -22,6 +22,9 @@ When setting custom coordinates for where the Far Lands begin, the exact beginni
 | generate-soulsand | true | true | Whether to generate soulsand. Soulsand and nether wart inside fortresses will still generate even when this is set to false. |
 | gravel-soulsand-limit | 128 | 64 | This is the maximum height that soul sand and gravel will generate at. |
 | | | | |
+| flat-bedrock-ceiling | false | false | Changes the bedrock ceiling to a flat layer.|
+| flat-bedrock-floor | false | false | Changes the bedrock floor to a flat layer.|
+| | | | |
 | generate-fortress | true | true | Whether to generate nether fortresses or not. This will override both vanilla and PaperSpigot world settings |
 | fortress-min | 64 | 48 | Minimum height for nether fortresses |
 | fortress-max | 90 | 70 | Maximum height for nether fortresses |
