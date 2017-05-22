@@ -12,6 +12,7 @@ When setting custom coordinates for where the Far Lands begin, the exact beginni
 |---|---|---|---|
 | enabled | false | N/A | Whether or not TallNether is enabled for the world. **This setting is required.**|
 | farlands | false | false | This will enable the classic Far Lands to generate should you go out that far in the nether. |
+| special-travel-agent | true | N/A | Allows TallNether to scan for portals up to 256 when traveling to the Nether (vanilla Minecraft only checks up to 128). Does not affect returning from the nether to the Overworld.|
 | lowX | -12550824 | -12550824 | The lowest coordinate along the x-axis before the Far Lands begin. |
 | lowZ | -12550824 | -12550824 | The lowest coordinate along the z-axis before the Far Lands begin. |
 | highX | 12550824 | 12550824 | The highest coordinate along the x-axis before the Far Lands begin. |
