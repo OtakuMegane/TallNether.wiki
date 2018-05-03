@@ -1,6 +1,6 @@
 TallNether will by default ignore any world not specified in the config file. 'enabled' is the only setting required; all other settings have built-in defaults that will be used if you do not put them in the config. Setting max-height or attempt values to 0 will disable generation of that item.
 
-If you need an extra copy of the base config file you can get it here: [config.yml](https://raw.githubusercontent.com/OtakuMegane/TallNether/master/config.yml)
+If you need an extra copy of the base config file you can get it here: [config.yml](https://raw.githubusercontent.com/OtakuMegane/TallNether/master/TallNether/src/main/resources/config.yml)
 
 Please note that many aspects of Minecraft's world generation are complex, not to mention the obfuscated code. I've spent considerable time experimenting and working out what all these settings really do but sometimes it's not 100% clear how something works or certain settings may cause odd behaviors. If possible it is recommended to experiment with the plugin on a test server or map first to be sure you like the result.
 
