@@ -46,11 +46,11 @@ When setting custom coordinates for where the Far Lands begin, the exact beginni
 | glowstone2-min-height | 0 | 0 |---| Minimum height for the second round of glowstone |
 | glowstone2-max-height | 256 | 128 |---| Maximum height for the second round of glowstone |
 | | | | | |
-| brown-shroom-attempts | 2 | 1 |---| How many attempts to generate brown mushroom patches |
+| brown-shroom-attempts | 2 | 50% chance | 25% chance | How many attempts to generate brown mushroom patches. Note: The vanilla method does one attempt with a percentage chance of succeeding. |
 | brown-shroom-min-height | 0 | 0 |---| Minimum height for brown mushrooms |
 | brown-shroom-max-height | 256 | 128 |---| Maximum height for brown mushrooms |
 | | | | | |
-| red-shroom-attempts | 2 | 1 |---| How many attempts to generate red mushroom patches |
+| red-shroom-attempts | 2 | 50% chance | 12.5% chance | How many attempts to generate red mushroom patches. Note: The vanilla method does one attempt with a percentage chance of succeeding. |
 | red-shroom-min-height | 0 | 0 |---| Minimum height for red mushrooms |
 | red-shroom-max-height | 256 | 128 |---| Maximum height for red mushrooms |
 | | | | | |
