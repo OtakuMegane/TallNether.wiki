@@ -30,7 +30,7 @@ When setting custom coordinates for where the Far Lands begin, the exact beginni
 | fortress-min | 64 | 48 |---| Minimum height for nether fortresses |
 | fortress-max | 90 | 70 |---| Maximum height for nether fortresses |
 | | | | | |
-| lavafall-attempts | 12 | 8 | 8 | How many times to attempt creating a lavafall |
+| lavafall-attempts | 16 | 8 | 8 | How many times to attempt creating a lavafall |
 | lavafall-min-height | 4 | 4 | 4 | Minimum height for lavafall generation |
 | lavafall-max-height | 248 | 120 | 120 | Maximum height for lavafall generation |
 | | | | | |
