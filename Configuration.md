@@ -30,9 +30,9 @@ When setting custom coordinates for where the Far Lands begin, the exact beginni
 | fortress-min | 64 | 48 |---| Minimum height for nether fortresses |
 | fortress-max | 90 | 70 |---| Maximum height for nether fortresses |
 | | | | | |
-| lavafall-attempts | 12 | 8 |---| How many times to attempt creating a lavafall |
-| lavafall-min-height | 4 | 4 |---| Minimum height for lavafall generation |
-| lavafall-max-height | 248 | 120 |---| Maximum height for lavafall generation |
+| lavafall-attempts | 12 | 8 | 8 | How many times to attempt creating a lavafall |
+| lavafall-min-height | 4 | 4 | 4 | Minimum height for lavafall generation |
+| lavafall-max-height | 248 | 120 | 120 | Maximum height for lavafall generation |
 | | | | | |
 | fire-attempts | 20 | 10 |---| How many times to attempt generating fire |
 | fire-min-height | 4 | 4 |---| Minimum height for fire |
@@ -58,9 +58,9 @@ When setting custom coordinates for where the Far Lands begin, the exact beginni
 | quartz-min-height | 10 | 10 |---| Minimum height for nether quartz |
 | quartz-max-height | 246 | 108 |---| Maximum height for nether quartz |
 | | | | | |
-| hidden-lava-attempts | 32 | 16 |---| How many attempts to generate hidden lava inside netherrack |
-| hidden-lava-min-height | 10 | 10 |---| Minimum height for hidden lava |
-| hidden-lava-max-height | 246 | 108 |---| Maximum height for hidden lava |
+| hidden-lava-attempts | 32 | 16 | 16 | How many attempts to generate hidden lava inside netherrack |
+| hidden-lava-min-height | 10 | 10 | 10 | Minimum height for hidden lava |
+| hidden-lava-max-height | 246 | 108 | 108 | Maximum height for hidden lava |
 | | | | | |
 | magma-block-attempts | 4 | 4 |---| How many attempts to generate veins of magma block |
 | magma-block-min-height | 43 | 27 |---| Minimum height for magma blocks |
