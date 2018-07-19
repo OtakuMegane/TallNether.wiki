@@ -10,23 +10,23 @@ When setting custom coordinates for where the Far Lands begin, the exact beginni
 
 | Setting | TallNether Default | Minecraft Default | Minecraft 1.13 Default | Effect |
 |---|---|---|---|---|
-| enabled | false | N/A |---| Whether or not TallNether is enabled for the world. **This setting is required.**|
-| farlands | false | false |---| This will enable the classic Far Lands to generate should you go out that far in the nether. |
-| special-travel-agent | true | N/A |---| Allows TallNether to scan for portals up to 256 when traveling to the Nether (vanilla Minecraft only checks up to 128). Does not affect returning from the nether to the Overworld.|
+| enabled | false | N/A | N/A | Whether or not TallNether is enabled for the world. **This setting is required.**|
+| farlands | false | false | false | This will enable the classic Far Lands to generate should you go out that far in the nether. |
+| special-travel-agent | true | N/A | N/A | Allows TallNether to scan for portals up to 256 when traveling to the Nether (vanilla Minecraft only checks up to 128). Does not affect returning from the nether to the Overworld.|
 | lowX | -12550824 | -12550824 |---| The lowest coordinate along the x-axis before the Far Lands begin. |
 | lowZ | -12550824 | -12550824 |---| The lowest coordinate along the z-axis before the Far Lands begin. |
 | highX | 12550824 | 12550824 |---| The highest coordinate along the x-axis before the Far Lands begin. |
 | highZ | 12550824 | 12550824 |---| The highest coordinate along the z-axis before the Far Lands begin. |
-| lava-sea-level | 48 | 32 |---| Sets what layer of the world the lava seas will be at. |
+| lava-sea-level | 48 | 32 | 32 | Sets what layer of the world the lava seas will be at. |
 | | | | | |
-| generate-gravel | true | true |---| Whether to generate gravel |
-| generate-soulsand | true | true |---| Whether to generate soulsand. Soulsand and nether wart inside fortresses will still generate even when this is set to false. |
+| generate-gravel | true | true | true | Whether to generate gravel |
+| generate-soulsand | true | true | true | Whether to generate soulsand. Soulsand and nether wart inside fortresses will still generate even when this is set to false. |
 | gravel-soulsand-limit | 128 | 64 |---| This is the maximum height that soul sand and gravel will generate at. |
 | | | | | |
-| flat-bedrock-ceiling | false | false |---| Changes the bedrock ceiling to a flat layer.|
-| flat-bedrock-floor | false | false |---| Changes the bedrock floor to a flat layer.|
+| flat-bedrock-ceiling | false | false | false | Changes the bedrock ceiling to a flat layer.|
+| flat-bedrock-floor | false | false | false | Changes the bedrock floor to a flat layer.|
 | | | | | |
-| generate-fortress | true | true | ---| Whether to generate nether fortresses or not. This will override both vanilla and PaperSpigot world settings |
+| generate-fortress | true | true | true | Whether to generate nether fortresses or not. This will override both vanilla and PaperSpigot world settings |
 | fortress-min | 64 | 48 |---| Minimum height for nether fortresses |
 | fortress-max | 90 | 70 |---| Maximum height for nether fortresses |
 | | | | | |
