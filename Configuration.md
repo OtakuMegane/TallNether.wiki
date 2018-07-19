@@ -39,20 +39,20 @@ When setting custom coordinates for where the Far Lands begin, the exact beginni
 | fire-max-height | 248 | 120 |---| Maximum height for fire |
 | | | | | |
 | glowstone1-attempts | 20 | 10 |---| How many attempts to generate glowstone on the first round. The first round uses a random attempt based on the setting, presumably to keep glowstone clusters from being too predictable. |
-| glowstone1-min-height | 4 | 4 |---| Minimum height for the first round of glowstone |
-| glowstone1-max-height | 248 | 120 |---| Maximum height for the first round of glowstone |
+| glowstone1-min-height | 4 | 4 | 4 | Minimum height for the first round of glowstone |
+| glowstone1-max-height | 248 | 120 | 120 | Maximum height for the first round of glowstone |
 | | | | | |
 | glowstone2-attempts | 20 | 10 |---| How many attempts to generate glowstone on the second round. The second round is done as a loop so changing this will have a more consistent and noticeable effect. |
 | glowstone2-min-height | 0 | 0 |---| Minimum height for the second round of glowstone |
 | glowstone2-max-height | 256 | 128 |---| Maximum height for the second round of glowstone |
 | | | | | |
 | brown-shroom-attempts | 2 | 50% chance | 25% chance | How many attempts to generate brown mushroom patches. Note: The vanilla method does one attempt with a percentage chance of succeeding. |
-| brown-shroom-min-height | 0 | 0 |---| Minimum height for brown mushrooms |
-| brown-shroom-max-height | 256 | 128 |---| Maximum height for brown mushrooms |
+| brown-shroom-min-height | 0 | 0 | 0 | Minimum height for brown mushrooms |
+| brown-shroom-max-height | 256 | 128 | 128 | Maximum height for brown mushrooms |
 | | | | | |
 | red-shroom-attempts | 2 | 50% chance | 12.5% chance | How many attempts to generate red mushroom patches. Note: The vanilla method does one attempt with a percentage chance of succeeding. |
-| red-shroom-min-height | 0 | 0 |---| Minimum height for red mushrooms |
-| red-shroom-max-height | 256 | 128 |---| Maximum height for red mushrooms |
+| red-shroom-min-height | 0 | 0 | 0 | Minimum height for red mushrooms |
+| red-shroom-max-height | 256 | 128 | 128 | Maximum height for red mushrooms |
 | | | | | |
 | quartz-attempts | 32 | 16 |---| How many attempts to generate nether quartz |
 | quartz-min-height | 10 | 10 |---| Minimum height for nether quartz |
