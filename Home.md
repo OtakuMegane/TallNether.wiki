@@ -3,4 +3,6 @@ TallNether is a Spigot/CraftBukkit plugin that changes the nether from 128 block
 
 [[Installation|Installation]]
 
-[[Configuration|Configuration]]
+## Configuration
+If you are on Minecraft 1.16 or later, refer to this configuration guide: [[1.16+  Configuration|1.16--Configuration]]  
+Otherwise refer to this one: [[Configuration|Configuration]]
