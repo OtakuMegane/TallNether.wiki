@@ -19,9 +19,9 @@ When setting custom coordinates for where the Far Lands begin, the exact beginni
 | highZ | 12550824 | 12550824 | The highest coordinate along the z-axis before the Far Lands begin. |
 | lava-sea-level | 48 | 32 | Sets what layer of the world the lava seas will be at. |
 | | | | | 
-| generate-gravel | true | true | Whether to generate gravel |
-| generate-soulsand | true | true | Whether to generate soulsand. Soulsand and nether wart inside fortresses will still generate even when this is set to false. |
-| gravel-soulsand-limit | 128 | 64 | This is the maximum height that soul sand and gravel will generate at. |
+| generate-gravel | true | true | Whether to generate gravel. Does not work after MC 1.12|
+| generate-soulsand | true | true | Whether to generate soulsand. Soulsand and nether wart inside fortresses will still generate even when this is set to false. Does not work after MC 1.12|
+| gravel-soulsand-limit | 128 | 64 | This is the maximum height that soul sand and gravel will generate at. Does not work after MC 1.12|
 | | | | | 
 | flat-bedrock-ceiling | false | false | Changes the bedrock ceiling to a flat layer. **PaperSpigot:** If not specified in config.yml, this will default to Paper's world-specific setting. |
 | flat-bedrock-floor | false | false | Changes the bedrock floor to a flat layer. **PaperSpigot:** If not specified in config.yml, this will default to Paper's world-specific setting. |
