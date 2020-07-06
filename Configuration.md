@@ -1,3 +1,5 @@
+NOTE: This is for configuration on Minecraft 1.15.2 and earlier. For 1.16 and up see here: [[1.16 Configuration|1.16--Configuration]]
+
 TallNether will by default ignore any world not specified in the config file. 'enabled' is the only setting required; all other settings have built-in defaults that will be used if you do not put them in the config. Setting max-height or attempt values to 0 will disable generation of that item.
 
 If you need an extra copy of the base config file you can get it here: [config.yml](https://raw.githubusercontent.com/OtakuMegane/TallNether/master/TallNether/src/main/resources/config.yml)
